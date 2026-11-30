@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Search — TechPulse Korea | The Schneider Team</title>
+<meta name="description" content="Search sample properties in Virginia, Maryland and Washington, D.C. — rebuilt WordPress demo.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Realty One Group Capital — McLean, VA 22102</span>
+  <span><a href="tel:+17039285990">703-928-5990</a> &nbsp;·&nbsp; <a href="mailto:k@dwellwashington.com">k@dwellwashington.com</a></span>
+</div></div>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html" style="text-decoration:none">
+    <span class="mark">S</span>
+    <span><span class="name">The Schneider Team</span><br><span class="sub">TechPulse Korea · Realty One Group</span></span>
+  </a>
+  <nav class="main">
+    <a href="index.html">Home</a>
+    <a href="listings.html" class="active">Property Search</a>
+    <a href="listings.html">Residential</a>
+    <a href="listings.html">Commercial</a>
+    <a href="agents.html">Agents</a>
+    <a href="news.html">News</a>
+    <a href="guides.html">Guides</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="btn small" href="valuation.html">What&rsquo;s My Home Worth?</a>
+</div></header>
+
+<div class="page-hero"><div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Property Search</div>
+  <h1>Find Properties</h1>
+  <p>Residential, commercial and small-business properties across Virginia, Maryland and Washington, D.C. — search and filter below. County IDX map is intentionally not included, per the client&rsquo;s brief; the live site connects IDX through the client&rsquo;s own IDX account.</p>
+</div></div>
+
+<div class="searchbar"><div class="wrap">
+  <form id="search-form">
+    <label class="field grow">Search by city or keyword
+      <input id="f-q" type="text" placeholder="e.g. McLean, Fairfax, condo…">
+    </label>
+    <label class="field">Area
+      <select id="f-location">
+        <option value="any">Any area</option>
+        <option value="Virginia">Virginia</option>
+        <option value="Maryland">Maryland</option>
+        <option value="DC">Washington, D.C.</option>
+      </select>
+    </label>
+    <label class="field">Type
+      <select id="f-type">
+        <option value="any">Any type</option>
+        <option value="house">Single Family</option>
+        <option value="townhouse">Townhouse</option>
+        <option value="condo">Condo</option>
+      </select>
+    </label>
+    <label class="field">Status
+      <select id="f-status">
+        <option value="any">For Sale / Sold</option>
+        <option value="sale">For Sale</option>
+        <option value="sold">Sold</option>
+      </select>
+    </label>
+    <label class="field">Max price
+      <select id="f-price">
+        <option value="0">No max</option>
+        <option value="500000">$500,000</option>
+        <option value="1000000">$1,000,000</option>
+        <option value="2000000">$2,000,000</option>
+      </select>
+    </label>
+    <button class="btn navy" type="submit">Search</button>
+  </form>
+</div></div>
+
+<main><section class="block"><div class="wrap">
+  <div class="demo-note"><strong>Demo note:</strong> all 8 listings below are <strong>sample placeholder data</strong> for layout only — not real properties, prices or addresses.</div>
+  <p class="sec-sub" id="result-count">8 properties found</p>
+  <div class="grid cols-4" id="listing-grid">
+    <article class="card" data-listing data-area="Virginia" data-type="house" data-status="sale" data-price="1250000">
+      <img src="assets/img/prop-1.svg" alt="Sample home in McLean, VA">
+      <div class="body"><span class="badge sale">For Sale</span><div class="price">$1,250,000</div>
+        <h3>Sample Single Family — McLean, VA</h3><p>5 bd · 4 ba · 3,400 sq ft · sample listing.</p>
+        <div class="meta"><span>McLean, VA</span><span>Single Family</span></div></div>
+    </article>
+    <article class="card" data-listing data-area="Virginia" data-type="townhouse" data-status="sale" data-price="780000">
+      <img src="assets/img/prop-2.svg" alt="Sample townhouse in Arlington, VA">
+      <div class="body"><span class="badge sale">For Sale</span><div class="price">$780,000</div>
+        <h3>Sample Townhouse — Arlington, VA</h3><p>3 bd · 2.5 ba · 1,850 sq ft · sample listing.</p>
+        <div class="meta"><span>Arlington, VA</span><span>Townhouse</span></div></div>
+    </article>
+    <article class="card" data-listing data-area="Virginia" data-type="house" data-status="sold" data-price="980000">
+      <img src="assets/img/prop-3.svg" alt="Sample home in Fairfax, VA">
+      <div class="body"><span class="badge sold">Sold</span><div class="price">$980,000</div>
+        <h3>Sample Single Family — Fairfax, VA</h3><p>4 bd · 3 ba · 2,600 sq ft · sample listing.</p>
+        <div class="meta"><span>Fairfax, VA</span><span>Single Family</span></div></div>
+    </article>
+    <article class="card" data-listing data-area="Maryland" data-type="condo" data-status="sale" data-price="520000">
+      <img src="assets/img/prop-4.svg" alt="Sample condo in Bethesda, MD">
+      <div class="body"><span class="badge new">New</span><div class="price">$520,000</div>
+        <h3>Sample Condo — Bethesda, MD</h3><p>2 bd · 2 ba · 1,150 sq ft · sample listing.</p>
+        <div class="meta"><span>Bethesda, MD</span><span>Condo</span></div></div>
+    </article>
+    <article class="card" data-listing data-area="Virginia" data-type="house" data-status="sale" data-price="1450000">
+      <img src="assets/img/prop-5.svg" alt="Sample home in Vienna, VA">
+      <div class="body"><span class="badge sale">For Sale</span><div class="price">$1,450,000</div>
+        <h3>Sample Single Family — Vienna, VA</h3><p>5 bd · 4.5 ba · 3,900 sq ft · sample listing.</p>
+        <div class="meta"><span>Vienna, VA</span><span>Single Family</span></div></div>
+    </article>
+    <article class="card" data-listing data-area="DC" data-type="condo" data-status="sale" data-price="640000">
+      <img src="assets/img/prop-6.svg" alt="Sample condo in Washington, D.C.">
+      <div class="body"><span class="badge sale">For Sale</span><div class="price">$640,000</div>
+        <h3>Sample Condo — Washington, D.C.</h3><p>2 bd · 2 ba · 1,280 sq ft · sample listing.</p>
+        <div class="meta"><span>Washington, D.C.</span><span>Condo</span></div></div>
+    </article>
+    <article class="card" data-listing data-area="Virginia" data-type="townhouse" data-status="sold" data-price="695000">
+      <img src="assets/img/prop-7.svg" alt="Sample townhouse in Annandale, VA">
+      <div class="body"><span class="badge sold">Sold</span><div class="price">$695,000</div>
+        <h3>Sample Townhouse — Annandale, VA</h3><p>3 bd · 3 ba · 1,950 sq ft · sample listing.</p>
+        <div class="meta"><span>Annandale, VA</span><span>Townhouse</span></div></div>
+    </article>
+    <article class="card" data-listing data-area="Maryland" data-type="house" data-status="sale" data-price="890000">
+      <img src="assets/img/prop-8.svg" alt="Sample home in Rockville, MD">
+      <div class="body"><span class="badge sale">For Sale</span><div class="price">$890,000</div>
+        <h3>Sample Single Family — Rockville, MD</h3><p>4 bd · 3 ba · 2,750 sq ft · sample listing.</p>
+        <div class="meta"><span>Rockville, MD</span><span>Single Family</span></div></div>
+    </article>
+  </div>
+  <p id="no-results" style="display:none; margin-top:16px; color:var(--muted)">No sample properties match those filters. Try widening the search.</p>
+  <p style="margin-top:24px; color:var(--muted); font-size:14px">Commercial and small-business listings use the same layout — on the live WordPress site they are separate categories fed by the same IDX/property plugin, with the county map disabled per the brief.</p>
+</div></section></main>
+
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <h4>The Schneider Team</h4>
+      <p style="font-size:14px">Realty One Group Capital<br>7925 Jones Branch Dr #4275<br>McLean, VA 22102<br>703-928-5990<br>k@dwellwashington.com</p>
+    </div>
+    <div><h4>Explore</h4>
+      <a href="index.html">Home</a><a href="listings.html">Residential</a><a href="listings.html">Commercial</a><a href="listings.html">Property Search</a><a href="agents.html">Agents</a><a href="news.html">News</a>
+    </div>
+    <div><h4>Services</h4>
+      <a href="listings.html">Buying</a><a href="valuation.html">Selling</a><a href="valuation.html">What&rsquo;s My Home Worth?</a><a href="calculator.html">Mortgage Calculator</a><a href="contact.html">Contact</a>
+    </div>
+    <div><h4>Subscribe to our newsletter</h4>
+      <p style="font-size:14px">Weekly Korean real estate news, free.</p>
+      <form class="newsletter" data-demo-form><input type="email" required placeholder="Email address" aria-label="Email"><button class="btn small" type="submit">Submit</button></form>
+      <div class="form-ok" style="margin-top:10px">Thanks — demo form, nothing was sent.</div>
+    </div>
+  </div>
+  <div class="bottom"><span>&copy; 2026 The Schneider Team — rebuilt WordPress demo for contest entry.</span><span>Demo only · sample content</span></div>
+</div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechPulse Korea — Washington Metro Real Estate | The Schneider Team</title>
+<meta name="description" content="Rebuilt WordPress demo for techpulsekorea.com — The Schneider Team, Realty One Group Capital. Korean real estate news, property search, home valuation.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Realty One Group Capital — McLean, VA 22102</span>
+  <span><a href="tel:+17039285990">703-928-5990</a> &nbsp;·&nbsp; <a href="mailto:k@dwellwashington.com">k@dwellwashington.com</a></span>
+</div></div>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html" style="text-decoration:none">
+    <span class="mark">S</span>
+    <span><span class="name">The Schneider Team</span><br><span class="sub">TechPulse Korea · Realty One Group</span></span>
+  </a>
+  <nav class="main">
+    <a href="index.html" class="active">Home</a>
+    <a href="listings.html">Property Search</a>
+    <a href="listings.html">Residential</a>
+    <a href="listings.html">Commercial</a>
+    <a href="agents.html">Agents</a>
+    <a href="news.html">News</a>
+    <a href="guides.html">Guides</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="btn small" href="valuation.html">What&rsquo;s My Home Worth?</a>
+</div></header>
+
+<!-- Featured news slideshow -->
+<div class="hero"><div class="slides" id="slides">
+  <div class="slide active">
+    <img src="assets/img/hero-1.svg" alt="Washington Metro real estate">
+    <div class="cap">
+      <div class="kicker">부동산 정보 소식지 — 내집장만</div>
+      <h1>Useful, practical real estate news for Korean homeowners in the Washington Metro area</h1>
+      <p>Our free newsletter is handed out at Korean grocery stores near you — now also online, every week.</p>
+      <a class="btn" href="news.html">Read the latest news</a>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="assets/img/hero-2.svg" alt="Real estate seminar">
+    <div class="cap">
+      <div class="kicker">부동산 세미나</div>
+      <h1>Join the Schneider Team&rsquo;s home-buying seminar — prepared with care, like an orchestra</h1>
+      <p>Buying, selling, investing and home management, explained step by step in Korean.</p>
+      <a class="btn" href="news.html">See seminar schedule</a>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="assets/img/hero-3.svg" alt="Home management">
+    <div class="cap">
+      <div class="kicker">내집관리 — My Home Project</div>
+      <h1>Your home, protected by you: every home-management guide in one place</h1>
+      <p>Maintenance checklists, seasonal care and trusted local vendors for your house.</p>
+      <a class="btn" href="news.html">Browse home-care guides</a>
+    </div>
+  </div>
+</div>
+<div class="slide-dots" id="slide-dots"></div>
+<div class="slide-nav">
+  <button id="slide-prev" type="button" aria-label="Previous slide">&#8249;</button>
+  <button id="slide-next" type="button" aria-label="Next slide">&#8250;</button>
+</div></div>
+
+<!-- Property search -->
+<div class="searchbar"><div class="wrap">
+  <form id="search-form">
+    <label class="field grow">Search by city or keyword
+      <input id="f-q" type="text" placeholder="e.g. McLean, Fairfax, condo…">
+    </label>
+    <label class="field">Area
+      <select id="f-location">
+        <option value="any">Any area</option>
+        <option value="Virginia">Virginia</option>
+        <option value="Maryland">Maryland</option>
+        <option value="DC">Washington, D.C.</option>
+      </select>
+    </label>
+    <label class="field">Type
+      <select id="f-type">
+        <option value="any">Any type</option>
+        <option value="house">Single Family</option>
+        <option value="townhouse">Townhouse</option>
+        <option value="condo">Condo</option>
+      </select>
+    </label>
+    <label class="field">Status
+      <select id="f-status">
+        <option value="any">For Sale / Sold</option>
+        <option value="sale">For Sale</option>
+        <option value="sold">Sold</option>
+      </select>
+    </label>
+    <label class="field">Max price
+      <select id="f-price">
+        <option value="0">No max</option>
+        <option value="500000">$500,000</option>
+        <option value="1000000">$1,000,000</option>
+        <option value="2000000">$2,000,000</option>
+      </select>
+    </label>
+    <button class="btn navy" type="submit">Search</button>
+  </form>
+</div></div>
+
+<main>
+<section class="block"><div class="wrap">
+  <div class="demo-note"><strong>Demo note:</strong> this is a rebuilt-theme demo for the contest. Listings and articles below are <strong>sample placeholder data</strong> — not real properties or posts. No AI-generated article is published as real content.</div>
+  <div class="sec-head"><h2>Featured Properties</h2><a href="listings.html">View all properties &rarr;</a></div>
+  <p class="sec-sub" id="result-count">8 sample properties</p>
+  <div class="grid cols-4" id="listing-grid">
+    <article class="card" data-listing data-area="Virginia" data-type="house" data-status="sale" data-price="1250000">
+      <img src="assets/img/prop-1.svg" alt="Sample home in McLean, VA">
+      <div class="body"><span class="badge sale">For Sale</span>
+        <div class="price">$1,250,000</div>
+        <h3><a href="listings.html">Sample Single Family — McLean, VA</a></h3>
+        <p>5 bd · 4 ba · 3,400 sq ft · sample listing for demo layout only.</p>
+        <div class="meta"><span>McLean, VA</span><span>Single Family</span></div>
+      </div>
+    </article>
+    <article class="card" data-listing data-area="Virginia" data-type="townhouse" data-status="sale" data-price="780000">
+      <img src="assets/img/prop-2.svg" alt="Sample townhouse in Arlington, VA">
+      <div class="body"><span class="badge sale">For Sale</span>
+        <div class="price">$780,000</div>
+        <h3><a href="listings.html">Sample Townhouse — Arlington, VA</a></h3>
+        <p>3 bd · 2.5 ba · 1,850 sq ft · sample listing for demo layout only.</p>
+        <div class="meta"><span>Arlington, VA</span><span>Townhouse</span></div>
+      </div>
+    </article>
+    <article class="card" data-listing data-area="Virginia" data-type="house" data-status="sold" data-price="980000">
+      <img src="assets/img/prop-3.svg" alt="Sample home in Fairfax, VA">
+      <div class="body"><span class="badge sold">Sold</span>
+        <div class="price">$980,000</div>
+        <h3><a href="listings.html">Sample Single Family — Fairfax, VA</a></h3>
+        <p>4 bd · 3 ba · 2,600 sq ft · sample listing for demo layout only.</p>
+        <div class="meta"><span>Fairfax, VA</span><span>Single Family</span></div>
+      </div>
+    </article>
+    <article class="card" data-listing data-area="Maryland" data-type="condo" data-status="sale" data-price="520000">
+      <img src="assets/img/prop-4.svg" alt="Sample condo in Bethesda, MD">
+      <div class="body"><span class="badge new">New</span>
+        <div class="price">$520,000</div>
+        <h3><a href="listings.html">Sample Condo — Bethesda, MD</a></h3>
+        <p>2 bd · 2 ba · 1,150 sq ft · sample listing for demo layout only.</p>
+        <div class="meta"><span>Bethesda, MD</span><span>Condo</span></div>
+      </div>
+    </article>
+  </div>
+  <p id="no-results" style="display:none; margin-top:16px; color:var(--muted)">No sample properties match those filters. Try widening the search.</p>
+</div></section>
+
+<!-- News posting columns -->
+<section class="block alt"><div class="wrap">
+  <div class="sec-head"><h2>Latest News &amp; Columns</h2><a href="news.html">All news &rarr;</a></div>
+  <p class="sec-sub">Posting columns from the original site, rebuilt as a clean WordPress blog — homepage slideshow above, columns below.</p>
+  <div class="news-cols">
+    <div class="news-col">
+      <h3>부동산 정보 소식지 — 내집장만</h3>
+      <div class="news-item"><img src="assets/img/news-1.svg" alt="Newsletter sample">
+        <div><h4><a href="article.html">Sample headline: what first-time buyers should check before an offer</a></h4><div class="date">Sample post · Newsletter column · demo placeholder</div></div></div>
+      <div class="news-item"><img src="assets/img/news-3.svg" alt="Market news sample">
+        <div><h4><a href="article.html">Sample headline: Washington Metro market update for this month</a></h4><div class="date">Sample post · Market news · demo placeholder</div></div></div>
+      <div class="news-item"><img src="assets/img/news-2.svg" alt="Seminar sample">
+        <div><h4><a href="article.html">Sample headline: seminar recap — how mortgage pre-approval really works</a></h4><div class="date">Sample post · Seminar column · demo placeholder</div></div></div>
+    </div>
+    <div class="news-col">
+      <h3>부동산 생생 정보 &amp; 내집관리</h3>
+      <div class="news-item"><img src="assets/img/news-3.svg" alt="Local news sample">
+        <div><h4><a href="article.html">Sample headline: local news for Korean families moving to Northern Virginia</a></h4><div class="date">Sample post · Local news · demo placeholder</div></div></div>
+      <div class="news-item"><img src="assets/img/news-4.svg" alt="Home care sample">
+        <div><h4><a href="article.html">Sample headline: seasonal home-care checklist for your house</a></h4><div class="date">Sample post · Home care · demo placeholder</div></div></div>
+      <div class="news-item"><img src="assets/img/news-1.svg" alt="Newsletter sample">
+        <div><h4><a href="article.html">Sample headline: selling in winter — what sellers should prepare</a></h4><div class="date">Sample post · Newsletter column · demo placeholder</div></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- About + stats -->
+<section class="block"><div class="wrap">
+  <div class="sec-head"><h2>The Schneider Team</h2></div>
+  <p class="sec-sub">Built on a company philosophy that values the future more than present profit — a Korean real estate team verified by years of positive client reviews and top industry results, focused on investment, brokerage and development. Your assets always come first.</p>
+  <div class="stats">
+    <div class="stat"><b>12</b><span>Years in business</span></div>
+    <div class="stat"><b>11</b><span>Agents</span></div>
+    <div class="stat"><b>40m+</b><span>Million sq. ft. under management</span></div>
+    <div class="stat"><b>3</b><span>Countries with operations</span></div>
+    <div class="stat"><b>$40M+</b><span>Total asset value</span></div>
+  </div>
+  <p style="margin-top:20px"><a class="btn navy" href="agents.html">Meet our agents</a> &nbsp; <a class="btn ghost" href="calculator.html">Mortgage calculator</a></p>
+</div></section>
+</main>
+
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <h4>The Schneider Team</h4>
+      <p style="font-size:14px">Realty One Group Capital<br>7925 Jones Branch Dr #4275<br>McLean, VA 22102<br>703-928-5990<br>k@dwellwashington.com</p>
+    </div>
+    <div><h4>Explore</h4>
+      <a href="index.html">Home</a><a href="listings.html">Residential</a><a href="listings.html">Commercial</a><a href="listings.html">Property Search</a><a href="agents.html">Agents</a><a href="news.html">News</a>
+    </div>
+    <div><h4>Services</h4>
+      <a href="listings.html">Buying</a><a href="valuation.html">Selling</a><a href="valuation.html">What&rsquo;s My Home Worth?</a><a href="calculator.html">Mortgage Calculator</a><a href="contact.html">Contact</a>
+    </div>
+    <div><h4>Subscribe to our newsletter</h4>
+      <p style="font-size:14px">Weekly Korean real estate news, free.</p>
+      <form class="newsletter" data-demo-form><input type="email" required placeholder="Email address" aria-label="Email"><button class="btn small" type="submit">Submit</button></form>
+      <div class="form-ok" style="margin-top:10px">Thanks — demo form, nothing was sent.</div>
+    </div>
+  </div>
+  <div class="bottom"><span>&copy; 2026 The Schneider Team — rebuilt WordPress demo for contest entry.</span><span>Demo only · sample content</span></div>
+</div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

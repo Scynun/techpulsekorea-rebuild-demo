@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mortgage Calculator — TechPulse Korea | The Schneider Team</title>
+<meta name="description" content="Estimate your monthly mortgage payment — principal, interest, tax and insurance. Rebuilt WordPress demo.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Realty One Group Capital — McLean, VA 22102</span>
+  <span><a href="tel:+17039285990">703-928-5990</a> &nbsp;·&nbsp; <a href="mailto:k@dwellwashington.com">k@dwellwashington.com</a></span>
+</div></div>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html" style="text-decoration:none">
+    <span class="mark">S</span>
+    <span><span class="name">The Schneider Team</span><br><span class="sub">TechPulse Korea · Realty One Group</span></span>
+  </a>
+  <nav class="main">
+    <a href="index.html">Home</a>
+    <a href="listings.html">Property Search</a>
+    <a href="listings.html">Residential</a>
+    <a href="listings.html">Commercial</a>
+    <a href="agents.html">Agents</a>
+    <a href="news.html">News</a>
+    <a href="guides.html">Guides</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a class="btn small" href="valuation.html">What&rsquo;s My Home Worth?</a>
+</div></header>
+
+<div class="page-hero"><div class="wrap">
+  <div class="breadcrumb"><a href="index.html">Home</a> / Mortgage Calculator</div>
+  <h1>Mortgage Calculator</h1>
+  <p>Estimate your monthly payment before you make an offer. Tax and insurance figures are demo estimates — your lender will confirm the exact numbers.</p>
+</div></div>
+
+<main><section class="block"><div class="wrap">
+  <div class="form-card">
+    <form id="calc-form">
+      <label for="c-price">Home price ($)</label>
+      <input id="c-price" type="number" min="0" value="850000" required>
+      <label for="c-down">Down payment ($)</label>
+      <input id="c-down" type="number" min="0" value="170000" required>
+      <div class="row">
+        <div><label for="c-rate">Interest rate (% / year)</label><input id="c-rate" type="number" min="0" step="0.01" value="6.5" required></div>
+        <div><label for="c-years">Loan term (years)</label>
+          <select id="c-years"><option value="30" selected>30 years</option><option value="20">20 years</option><option value="15">15 years</option></select></div>
+      </div>
+      <p style="margin-top:18px"><button class="btn navy" type="submit">Calculate monthly payment</button></p>
+    </form>
+    <div class="result-box" id="calc-result" style="display:none">
+      Estimated monthly payment: <b id="calc-monthly">—</b><br>
+      <span style="font-size:14px; color:var(--muted)">
+      Principal &amp; interest: <span id="calc-pi">—</span> · Property tax (~1.1%/yr): <span id="calc-tax">—</span> · Insurance (~0.35%/yr): <span id="calc-ins">—</span><br>
+      Loan amount: <span id="calc-loan">—</span></span>
+    </div>
+    <p style="margin-top:14px; color:var(--muted); font-size:14px">Demo calculator — runs entirely in your browser, nothing is sent anywhere. Want a precise quote? <a href="contact.html">Talk to our experts</a>.</p>
+  </div>
+</div></section></main>
+
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div>
+      <h4>The Schneider Team</h4>
+      <p style="font-size:14px">Realty One Group Capital<br>7925 Jones Branch Dr #4275<br>McLean, VA 22102<br>703-928-5990<br>k@dwellwashington.com</p>
+    </div>
+    <div><h4>Explore</h4>
+      <a href="index.html">Home</a><a href="listings.html">Residential</a><a href="listings.html">Commercial</a><a href="listings.html">Property Search</a><a href="agents.html">Agents</a><a href="news.html">News</a>
+    </div>
+    <div><h4>Services</h4>
+      <a href="listings.html">Buying</a><a href="valuation.html">Selling</a><a href="valuation.html">What&rsquo;s My Home Worth?</a><a href="calculator.html">Mortgage Calculator</a><a href="contact.html">Contact</a>
+    </div>
+    <div><h4>Subscribe to our newsletter</h4>
+      <p style="font-size:14px">Weekly Korean real estate news, free.</p>
+      <form class="newsletter" data-demo-form><input type="email" required placeholder="Email address" aria-label="Email"><button class="btn small" type="submit">Submit</button></form>
+      <div class="form-ok" style="margin-top:10px">Thanks — demo form, nothing was sent.</div>
+    </div>
+  </div>
+  <div class="bottom"><span>&copy; 2026 The Schneider Team — rebuilt WordPress demo for contest entry.</span><span>Demo only · sample content</span></div>
+</div></footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
