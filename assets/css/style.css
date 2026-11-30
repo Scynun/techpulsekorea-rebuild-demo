@@ -40,24 +40,25 @@ header.site { background: #fff; border-bottom: 1px solid var(--line); position: 
 header.site .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; }
 .brand { display: flex; align-items: center; gap: 12px; }
 .brand .mark {
-  width: 46px; height: 46px; border-radius: 8px; background: var(--navy); color: var(--gold-2);
+  width: 40px; height: 40px; border-radius: 8px; background: var(--navy); color: var(--gold-2);
   display: flex; align-items: center; justify-content: center;
-  font-family: Georgia, serif; font-size: 24px; font-weight: bold;
+  font-family: Georgia, serif; font-size: 22px; font-weight: bold;
 }
-.brand .name { font-family: Georgia, serif; font-size: 20px; font-weight: bold; color: var(--navy); line-height: 1.1; }
-.brand .sub { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
-nav.main { display: flex; gap: 4px; flex-wrap: wrap; }
-nav.main a { padding: 8px 11px; border-radius: 6px; font-weight: 600; font-size: 14.5px; color: var(--navy); }
+.brand .name { font-family: Georgia, serif; font-size: 18px; font-weight: bold; color: var(--navy); line-height: 1.1; }
+.brand .sub { font-size: 10px; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+nav.main { display: flex; gap: 2px; flex-wrap: wrap; }
+nav.main a { padding: 8px 6px; border-radius: 6px; font-weight: 600; font-size: 13.5px; color: var(--navy); white-space: nowrap; }
 nav.main a:hover, nav.main a.active { background: var(--navy); color: #fff; text-decoration: none; }
 .btn {
   display: inline-block; background: var(--gold); color: #1a1a1a; font-weight: 700;
-  padding: 10px 18px; border-radius: 8px; border: 0; cursor: pointer; font-size: 15px;
+  padding: 10px 18px; border-radius: 8px; border: 0; cursor: pointer; font-size: 15px; white-space: nowrap;
 }
 .btn:hover { background: var(--gold-2); text-decoration: none; }
 .btn.navy { background: var(--navy); color: #fff; }
 .btn.navy:hover { background: var(--navy-2); }
 .btn.ghost { background: #fff; border: 1px solid var(--navy); color: var(--navy); }
-.btn.small { padding: 7px 12px; font-size: 13.5px; }
+.btn.small { padding: 8px 14px; font-size: 14px; }
+header.site .wrap { gap: 12px; }
 
 /* Hero slideshow */
 .hero { position: relative; background: var(--navy); overflow: hidden; }
@@ -208,6 +209,7 @@ footer.site .bottom { border-top: 1px solid rgba(255,255,255,.15); padding: 14px
   .stats { grid-template-columns: repeat(3, 1fr); }
   footer.site .cols { grid-template-columns: 1fr 1fr; }
   nav.main { display: none; }
+  header.site .btn { display: none; }
   .slide h1 { font-size: 28px; }
   .slides { height: 400px; }
 }
